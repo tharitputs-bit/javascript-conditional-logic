@@ -1,15 +1,10 @@
 //Exercise 1
 let lightBulbStatus = "On";
 
-// Start coding here.
-
-function checkLightBulbStatus(status){
-    if (status === "On") {
-        return console.log("Lightbulb is On.");
-    } else {
-        return console.log("Light bulb is Off.");
-    }
+// Start coding here.   
+if (lightBulbStatus === "On"){
+    console.log("Light bulb is On.");
 }
-
-checkLightBulbStatus(lightBulbStatus)
-
+else{
+    console.log("Light bulb is Off.");
+}

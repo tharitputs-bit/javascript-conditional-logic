@@ -3,21 +3,16 @@
 let lightBulbStatus = "On";
 
 //Start coding here
-function checkLightBulbStatus(status){
-    switch (status) {
-        case "On" :
-            console.log("Lightbulb is On.");
+switch(lightBulbStatus){
+    case "On":
+        console.log("Light bulb is On.");
         break;
-        case "Off" :
-            console.log("Lightbulb is Off.");
+    case "Off":
+        console.log("Light bulb is Off.");
         break;
-        case "Broken" :
-            console.log("Lightbulb is Broken.");
+     case "Broken":
+        console.log("Light bulb is Broken.");
         break;
-        default:
-            console.log("Please choose the correct input (On/Off/Broken)")
-        break;
-    }
+    default:
+        console.log("Please choose the correct input (On/Off/Broken)");
 }
-
-checkLightBulbStatus(lightBulbStatus)

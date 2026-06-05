@@ -1,9 +1,8 @@
 let favoriteBooks = [];
 
 function addFavoriteBook(bookName) {
-  // Start coding here !
-  if (bookName.toLowerCase().includes("beauty")){
-    return favoriteBooks.push(bookName);
+  if(bookName.includes("Beauty")){
+    return favoriteBooks.push(bookName)
   }
 }
 

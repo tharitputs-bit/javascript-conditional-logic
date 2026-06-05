@@ -1,8 +1,7 @@
 //Start coding here
-function greeting() {
-    return console.log("Hello ! 😁");
+const greeting = "Hello ! 😁";
+function greetingMassage (){
+    console.log(greeting);
 }
-
-greeting();
-
+greetingMassage();
 console.log("This line will be executed without any error.");
